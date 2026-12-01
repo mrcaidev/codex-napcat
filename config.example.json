@@ -1,0 +1,17 @@
+{
+  "ws": "ws://127.0.0.1:6098",
+  "admins": ["1577211659"],
+  "timezone": "Asia/Shanghai",
+  "concurrency": 4,
+  "queue": 5,
+  "contextMessages": 30,
+  "contextChars": 12000,
+  "rateWindowMs": 30000,
+  "rateCount": 3,
+  "reconnectMs": 2000,
+  "requestTimeoutMs": 10000,
+  "deployTimeoutMs": 180000,
+  "persona": "persona.md",
+  "chat": {"model": "gpt-6.2-sol", "effort": "low", "timeoutMs": 120000, "filesystem": "none"},
+  "admin": {"model": "gpt-6.2-astra", "effort": "high", "timeoutMs": 1800000, "filesystem": "write"}
+}

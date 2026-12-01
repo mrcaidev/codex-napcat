@@ -1,0 +1,18 @@
+[Unit]
+Description=Codex-NapCat QQ adapter
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/codex-napcat
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+EnvironmentFile=-%h/.config/codex-napcat/environment
+ExecStart=/usr/bin/env node dist/main.js
+Restart=always
+RestartSec=3
+KillMode=mixed
+TimeoutStopSec=40min
+UMask=0077
+
+[Install]
+WantedBy=default.target
